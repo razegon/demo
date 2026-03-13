@@ -1,13 +1,5 @@
-# GIT commands
+# Demo Project README
 
-git init - inicjalizuje środowisko GIT
+This is simple readme file
 
-git status
-git add fileName
-git commit -m "Message text"
-
-# Bash commands
-mkdir tworzy folder
-pwd pokazuje ścieżkę folderu
-ls pokazuje zawartość folderu
-ls -la pokazuje śczegółową zawartość folderu
+## Heading 2
